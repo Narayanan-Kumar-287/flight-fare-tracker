@@ -1,0 +1,75 @@
+name: Check fares
+
+on:
+  schedule:
+    # 3 times a day (07:43, 15:43, 23:43 India time). The script's quota saver
+    # decides which routes/dates actually get looked up on each run.
+    - cron: "13 2,10,18 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Check every date now (uses 2 searches per date)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fare-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Kolkata
+      STATE_PATH: docs/state.json
+      # Trip settings (not secret)
+      ORIGINS: CCJ,COK
+      DESTINATION: DEL
+      TRAVEL_DATE: "2027-01-22"
+      TRAVEL_DATES: "2027-01-19,2027-01-20,2027-01-22"
+      CURRENCY: INR
+      MIN_DROP: "100"
+      SLOW_UNTIL: "2027-01-10"
+      SLOW_EVERY_HOURS: "24"
+      EMAIL_VIA: ntfy
+      # Keys (set in GitHub > Settings > Secrets and variables > Actions)
+      SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check fares
+        run: |
+          FLAG=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force }}" = "true" ]; then FLAG="--force"; fi
+          python3 flight_alert.py $FLAG 2>&1 | tee run.txt
+          cat run.txt >> docs/log.txt
+          tail -n 400 docs/log.txt > docs/log.tmp && mv docs/log.tmp docs/log.txt
+
+      - name: Save remaining search quota
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.request
+          try:
+              d = json.load(urllib.request.urlopen(
+                  "https://serpapi.com/account.json?api_key=" + os.environ["SERPAPI_KEY"], timeout=30))
+              out = {k: d.get(k) for k in ("plan_searches_left", "searches_per_month", "plan_renewal_date")}
+              json.dump(out, open("docs/quota.json", "w"))
+          except Exception as e:
+              print("quota lookup failed:", e)
+          EOF
+
+      - name: Publish results
+        run: |
+          git config user.name "fare-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "Fare check $(date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

@@ -1,0 +1,4 @@
+﻿config.env
+state.mock.json
+__pycache__/
+*.log
