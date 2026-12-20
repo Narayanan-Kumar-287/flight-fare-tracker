@@ -48,8 +48,8 @@ def load_config() -> dict:
         "TARGET_PRICE", "MIN_DROP", "NTFY_TOPIC", "GMAIL_ADDRESS",
         "GMAIL_APP_PASSWORD", "ALERT_EMAIL_TO", "EMAIL_VIA", "NTFY_TOKEN",
     ]:
-        if os.environ.get(k):
-            cfg[k] = os.environ[k]
+        if os.environ.get(k, "").strip():
+            cfg[k] = os.environ[k].strip()
     cfg.setdefault("ORIGINS", "CCJ,COK")
     cfg.setdefault("DESTINATION", "DEL")
     cfg.setdefault("TRAVEL_DATE", "2027-01-22")
