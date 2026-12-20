@@ -118,3 +118,11 @@ No price drop - no alert sent.
 [CCJ-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-19 11:13)
 [COK-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-19 11:13)
 No price drop - no alert sent.
+=== check 2026-12-20 10:34 (manual) ===
+[CCJ-DEL-2027-01-19] could not fetch prices: HTTP Error 401: Unauthorized
+[COK-DEL-2027-01-19] could not fetch prices: HTTP Error 401: Unauthorized
+[CCJ-DEL-2027-01-20] could not fetch prices: HTTP Error 401: Unauthorized
+[COK-DEL-2027-01-20] could not fetch prices: HTTP Error 401: Unauthorized
+[CCJ-DEL-2027-01-22] could not fetch prices: HTTP Error 401: Unauthorized
+[COK-DEL-2027-01-22] could not fetch prices: HTTP Error 401: Unauthorized
+No price drop - no alert sent.
