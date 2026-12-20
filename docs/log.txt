@@ -166,3 +166,28 @@ No price drop - no alert sent.
 [CCJ-DEL-2027-01-18] skipped (quota saver; last checked 2026-12-20 10:37)
 [COK-DEL-2027-01-18] skipped (quota saver; last checked 2026-12-20 10:37)
 No price drop - no alert sent.
+=== check 2026-12-20 21:58 (manual) ===
+[CCJ-DEL-2027-01-16] now INR 9,736 | last 11653 | lowest seen 11653
+[COK-DEL-2027-01-16] now INR 10,617 | last 10617 | lowest seen 10617
+[CCJ-DEL-2027-01-17] now INR 14,724 | last 14724 | lowest seen 14724
+[COK-DEL-2027-01-17] now INR 10,617 | last 11413 | lowest seen 11413
+[CCJ-DEL-2027-01-18] now INR 11,789 | last 9068 | lowest seen 9068
+[COK-DEL-2027-01-18] now INR 11,306 | last 11306 | lowest seen 11306
+
+Alert:
+Kozhikode (CCJ) -> Delhi (DEL) on Sat 16 Jan
+Cheapest now: INR 9,736  (new lowest price (was INR 11,653, down INR 1,917))
+Top options:
+  INR 9,736  Air India Express IX 5901, IX 1040  21:35 -> 08:30  10h55m 1 stop(s)
+  INR 11,990  IndiGo 6E 876, 6E 6372  12:25 -> 18:50  6h25m 1 stop(s)
+  INR 12,572  IndiGo 6E 6072  13:00 -> 16:05  3h05m non-stop
+
+Kochi (COK) -> Delhi (DEL) on Sun 17 Jan
+Cheapest now: INR 10,617  (new lowest price (was INR 11,413, down INR 796))
+Top options:
+  INR 10,617  Air India AI 3330, AI 2556  20:30 -> 02:15  5h45m 1 stop(s)
+  INR 10,617  Air India AI 2652, AI 2424  00:50 -> 09:15  8h25m 1 stop(s)
+  INR 11,444  IndiGo 6E 903, 6E 817  17:35 -> 23:35  6h00m 1 stop(s)
+
+Checked 2026-12-20 21:58. Book: https://www.google.com/travel/flights
+  notification failed: 'ascii' codec can't encode character '\ufeff' in position 6: ordinal not in range(128)
