@@ -191,3 +191,11 @@ Top options:
 
 Checked 2026-12-20 21:58. Book: https://www.google.com/travel/flights
   notification failed: 'ascii' codec can't encode character '\ufeff' in position 6: ordinal not in range(128)
+=== check 2026-12-21 03:04 ===
+[CCJ-DEL-2027-01-16] skipped (quota saver; last checked 2026-12-20 21:58)
+[COK-DEL-2027-01-16] skipped (quota saver; last checked 2026-12-20 21:58)
+[CCJ-DEL-2027-01-17] skipped (quota saver; last checked 2026-12-20 21:58)
+[COK-DEL-2027-01-17] skipped (quota saver; last checked 2026-12-20 21:58)
+[CCJ-DEL-2027-01-18] skipped (quota saver; last checked 2026-12-20 21:58)
+[COK-DEL-2027-01-18] skipped (quota saver; last checked 2026-12-20 21:58)
+No price drop - no alert sent.
