@@ -1,8 +1,8 @@
 {
   "CCJ-DEL-2027-01-16": {
-    "last": 9736,
-    "lowest": 9736,
-    "checked_at": "2026-12-20 21:58",
+    "last": 8662,
+    "lowest": 8662,
+    "checked_at": "2026-12-21 10:24",
     "history": [
       [
         "2026-12-20 10:37",
@@ -11,11 +11,15 @@
       [
         "2026-12-20 21:58",
         9736
+      ],
+      [
+        "2026-12-21 10:24",
+        8662
       ]
     ],
     "top": [
       {
-        "price": 9736,
+        "price": 8662,
         "airline": "Air India Express",
         "flight_no": "IX 5901, IX 1040",
         "depart": "2027-01-16 21:35",
@@ -43,15 +47,15 @@
       }
     ],
     "last_alert": {
-      "at": "2026-12-20 21:58",
-      "price": 9736,
-      "why": "new lowest price (was INR 11,653, down INR 1,917)"
+      "at": "2026-12-21 10:24",
+      "price": 8662,
+      "why": "new lowest price (was INR 9,736, down INR 1,074)"
     }
   },
   "COK-DEL-2027-01-16": {
-    "last": 10617,
-    "lowest": 10617,
-    "checked_at": "2026-12-20 21:58",
+    "last": 10610,
+    "lowest": 10610,
+    "checked_at": "2026-12-21 10:24",
     "history": [
       [
         "2026-12-20 10:37",
@@ -60,20 +64,15 @@
       [
         "2026-12-20 21:58",
         10617
+      ],
+      [
+        "2026-12-21 10:24",
+        10610
       ]
     ],
     "top": [
       {
-        "price": 10617,
-        "airline": "Air India",
-        "flight_no": "AI 2856, AI 2408",
-        "depart": "2027-01-16 16:15",
-        "arrive": "2027-01-16 21:50",
-        "duration_min": 335,
-        "stops": 1
-      },
-      {
-        "price": 10617,
+        "price": 10610,
         "airline": "Air India",
         "flight_no": "AI 2652, AI 2424",
         "depart": "2027-01-16 00:50",
@@ -82,12 +81,21 @@
         "stops": 1
       },
       {
-        "price": 10617,
+        "price": 10610,
         "airline": "Air India",
-        "flight_no": "AI 3330, AI 2556",
+        "flight_no": "AI 2856, AI 816",
+        "depart": "2027-01-16 16:15",
+        "arrive": "2027-01-16 23:15",
+        "duration_min": 420,
+        "stops": 1
+      },
+      {
+        "price": 10610,
+        "airline": "Air India",
+        "flight_no": "AI 3330, AI 2956",
         "depart": "2027-01-16 20:30",
-        "arrive": "2027-01-17 02:15",
-        "duration_min": 345,
+        "arrive": "2027-01-17 03:30",
+        "duration_min": 420,
         "stops": 1
       }
     ],
@@ -100,7 +108,7 @@
   "CCJ-DEL-2027-01-17": {
     "last": 14724,
     "lowest": 14724,
-    "checked_at": "2026-12-20 21:58",
+    "checked_at": "2026-12-21 10:24",
     "history": [
       [
         "2026-12-20 10:37",
@@ -108,6 +116,10 @@
       ],
       [
         "2026-12-20 21:58",
+        14724
+      ],
+      [
+        "2026-12-21 10:24",
         14724
       ]
     ],
@@ -147,9 +159,9 @@
     }
   },
   "COK-DEL-2027-01-17": {
-    "last": 10617,
+    "last": 11413,
     "lowest": 10617,
-    "checked_at": "2026-12-20 21:58",
+    "checked_at": "2026-12-21 10:24",
     "history": [
       [
         "2026-12-20 10:37",
@@ -158,20 +170,15 @@
       [
         "2026-12-20 21:58",
         10617
+      ],
+      [
+        "2026-12-21 10:24",
+        11413
       ]
     ],
     "top": [
       {
-        "price": 10617,
-        "airline": "Air India",
-        "flight_no": "AI 3330, AI 2556",
-        "depart": "2027-01-17 20:30",
-        "arrive": "2027-01-18 02:15",
-        "duration_min": 345,
-        "stops": 1
-      },
-      {
-        "price": 10617,
+        "price": 11413,
         "airline": "Air India",
         "flight_no": "AI 2652, AI 2424",
         "depart": "2027-01-17 00:50",
@@ -180,12 +187,21 @@
         "stops": 1
       },
       {
+        "price": 11413,
+        "airline": "Air India",
+        "flight_no": "AI 3330, AI 2556",
+        "depart": "2027-01-17 20:30",
+        "arrive": "2027-01-18 02:15",
+        "duration_min": 345,
+        "stops": 1
+      },
+      {
         "price": 11444,
         "airline": "IndiGo",
-        "flight_no": "6E 903, 6E 817",
-        "depart": "2027-01-17 17:35",
-        "arrive": "2027-01-17 23:35",
-        "duration_min": 360,
+        "flight_no": "6E 6922, 6E 6406",
+        "depart": "2027-01-17 20:15",
+        "arrive": "2027-01-18 01:20",
+        "duration_min": 305,
         "stops": 1
       }
     ],
@@ -196,9 +212,9 @@
     }
   },
   "CCJ-DEL-2027-01-18": {
-    "last": 11789,
-    "lowest": 9068,
-    "checked_at": "2026-12-20 21:58",
+    "last": 8662,
+    "lowest": 8662,
+    "checked_at": "2026-12-21 10:24",
     "history": [
       [
         "2026-12-20 10:37",
@@ -207,16 +223,20 @@
       [
         "2026-12-20 21:58",
         11789
+      ],
+      [
+        "2026-12-21 10:24",
+        8662
       ]
     ],
     "top": [
       {
-        "price": 11789,
-        "airline": "IndiGo",
-        "flight_no": "6E 6932, 6E 651",
-        "depart": "2027-01-18 18:20",
-        "arrive": "2027-01-19 00:35",
-        "duration_min": 375,
+        "price": 8662,
+        "airline": "Air India Express",
+        "flight_no": "IX 5901, IX 1040",
+        "depart": "2027-01-18 21:35",
+        "arrive": "2027-01-19 08:30",
+        "duration_min": 655,
         "stops": 1
       },
       {
@@ -229,25 +249,25 @@
         "stops": 1
       },
       {
-        "price": 12572,
+        "price": 11789,
         "airline": "IndiGo",
-        "flight_no": "6E 6072",
-        "depart": "2027-01-18 13:00",
-        "arrive": "2027-01-18 16:05",
-        "duration_min": 185,
-        "stops": 0
+        "flight_no": "6E 6932, 6E 651",
+        "depart": "2027-01-18 18:20",
+        "arrive": "2027-01-19 00:35",
+        "duration_min": 375,
+        "stops": 1
       }
     ],
     "last_alert": {
-      "at": "2026-12-20 10:37",
-      "price": 9068,
-      "why": "tracking started"
+      "at": "2026-12-21 10:24",
+      "price": 8662,
+      "why": "new lowest price (was INR 9,068, down INR 406)"
     }
   },
   "COK-DEL-2027-01-18": {
     "last": 11306,
     "lowest": 11306,
-    "checked_at": "2026-12-20 21:58",
+    "checked_at": "2026-12-21 10:24",
     "history": [
       [
         "2026-12-20 10:37",
@@ -255,6 +275,10 @@
       ],
       [
         "2026-12-20 21:58",
+        11306
+      ],
+      [
+        "2026-12-21 10:24",
         11306
       ]
     ],
