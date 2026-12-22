@@ -1,8 +1,8 @@
 {
   "CCJ-DEL-2027-01-16": {
-    "last": 8662,
+    "last": 9398,
     "lowest": 8662,
-    "checked_at": "2026-12-21 10:24",
+    "checked_at": "2026-12-22 14:21",
     "history": [
       [
         "2026-12-20 10:37",
@@ -15,25 +15,20 @@
       [
         "2026-12-21 10:24",
         8662
+      ],
+      [
+        "2026-12-22 14:21",
+        9398
       ]
     ],
     "top": [
       {
-        "price": 8662,
+        "price": 9398,
         "airline": "Air India Express",
         "flight_no": "IX 5901, IX 1040",
         "depart": "2027-01-16 21:35",
         "arrive": "2027-01-17 08:30",
         "duration_min": 655,
-        "stops": 1
-      },
-      {
-        "price": 11990,
-        "airline": "IndiGo",
-        "flight_no": "6E 876, 6E 6372",
-        "depart": "2027-01-16 12:25",
-        "arrive": "2027-01-16 18:50",
-        "duration_min": 385,
         "stops": 1
       },
       {
@@ -44,6 +39,15 @@
         "arrive": "2027-01-16 16:05",
         "duration_min": 185,
         "stops": 0
+      },
+      {
+        "price": 13539,
+        "airline": "Air India Express + Air India",
+        "flight_no": "IX 5901, AI 2758",
+        "depart": "2027-01-16 21:35",
+        "arrive": "2027-01-17 03:10",
+        "duration_min": 335,
+        "stops": 1
       }
     ],
     "last_alert": {
@@ -53,9 +57,9 @@
     }
   },
   "COK-DEL-2027-01-16": {
-    "last": 10610,
+    "last": 11405,
     "lowest": 10610,
-    "checked_at": "2026-12-21 10:24",
+    "checked_at": "2026-12-22 14:21",
     "history": [
       [
         "2026-12-20 10:37",
@@ -68,11 +72,24 @@
       [
         "2026-12-21 10:24",
         10610
+      ],
+      [
+        "2026-12-22 14:21",
+        11405
       ]
     ],
     "top": [
       {
-        "price": 10610,
+        "price": 11405,
+        "airline": "Air India",
+        "flight_no": "AI 2856, AI 2408",
+        "depart": "2027-01-16 16:15",
+        "arrive": "2027-01-16 21:50",
+        "duration_min": 335,
+        "stops": 1
+      },
+      {
+        "price": 11405,
         "airline": "Air India",
         "flight_no": "AI 2652, AI 2424",
         "depart": "2027-01-16 00:50",
@@ -81,21 +98,12 @@
         "stops": 1
       },
       {
-        "price": 10610,
+        "price": 11405,
         "airline": "Air India",
-        "flight_no": "AI 2856, AI 816",
-        "depart": "2027-01-16 16:15",
-        "arrive": "2027-01-16 23:15",
-        "duration_min": 420,
-        "stops": 1
-      },
-      {
-        "price": 10610,
-        "airline": "Air India",
-        "flight_no": "AI 3330, AI 2956",
+        "flight_no": "AI 3330, AI 2556",
         "depart": "2027-01-16 20:30",
-        "arrive": "2027-01-17 03:30",
-        "duration_min": 420,
+        "arrive": "2027-01-17 02:15",
+        "duration_min": 345,
         "stops": 1
       }
     ],
@@ -106,9 +114,9 @@
     }
   },
   "CCJ-DEL-2027-01-17": {
-    "last": 14724,
+    "last": 15680,
     "lowest": 14724,
-    "checked_at": "2026-12-21 10:24",
+    "checked_at": "2026-12-22 14:21",
     "history": [
       [
         "2026-12-20 10:37",
@@ -121,27 +129,13 @@
       [
         "2026-12-21 10:24",
         14724
+      ],
+      [
+        "2026-12-22 14:21",
+        15680
       ]
     ],
     "top": [
-      {
-        "price": 14724,
-        "airline": "IndiGo",
-        "flight_no": "6E 876, 6E 710",
-        "depart": "2027-01-17 12:25",
-        "arrive": "2027-01-17 20:05",
-        "duration_min": 460,
-        "stops": 1
-      },
-      {
-        "price": 15033,
-        "airline": "IndiGo",
-        "flight_no": "6E 153, 6E 809",
-        "depart": "2027-01-17 08:15",
-        "arrive": "2027-01-17 15:00",
-        "duration_min": 405,
-        "stops": 1
-      },
       {
         "price": 15680,
         "airline": "IndiGo",
@@ -149,6 +143,24 @@
         "depart": "2027-01-17 12:25",
         "arrive": "2027-01-17 18:50",
         "duration_min": 385,
+        "stops": 1
+      },
+      {
+        "price": 15864,
+        "airline": "IndiGo",
+        "flight_no": "6E 6072",
+        "depart": "2027-01-17 13:00",
+        "arrive": "2027-01-17 16:05",
+        "duration_min": 185,
+        "stops": 0
+      },
+      {
+        "price": 15881,
+        "airline": "IndiGo",
+        "flight_no": "6E 153, 6E 2328",
+        "depart": "2027-01-17 08:15",
+        "arrive": "2027-01-17 13:25",
+        "duration_min": 310,
         "stops": 1
       }
     ],
@@ -159,9 +171,9 @@
     }
   },
   "COK-DEL-2027-01-17": {
-    "last": 11413,
+    "last": 11393,
     "lowest": 10617,
-    "checked_at": "2026-12-21 10:24",
+    "checked_at": "2026-12-22 14:21",
     "history": [
       [
         "2026-12-20 10:37",
@@ -174,20 +186,15 @@
       [
         "2026-12-21 10:24",
         11413
+      ],
+      [
+        "2026-12-22 14:21",
+        11393
       ]
     ],
     "top": [
       {
-        "price": 11413,
-        "airline": "Air India",
-        "flight_no": "AI 2652, AI 2424",
-        "depart": "2027-01-17 00:50",
-        "arrive": "2027-01-17 09:15",
-        "duration_min": 505,
-        "stops": 1
-      },
-      {
-        "price": 11413,
+        "price": 11393,
         "airline": "Air India",
         "flight_no": "AI 3330, AI 2556",
         "depart": "2027-01-17 20:30",
@@ -196,12 +203,21 @@
         "stops": 1
       },
       {
-        "price": 11444,
+        "price": 11393,
+        "airline": "Air India",
+        "flight_no": "AI 2652, AI 2424",
+        "depart": "2027-01-17 00:50",
+        "arrive": "2027-01-17 09:15",
+        "duration_min": 505,
+        "stops": 1
+      },
+      {
+        "price": 11417,
         "airline": "IndiGo",
-        "flight_no": "6E 6922, 6E 6406",
-        "depart": "2027-01-17 20:15",
-        "arrive": "2027-01-18 01:20",
-        "duration_min": 305,
+        "flight_no": "6E 284, 6E 2375",
+        "depart": "2027-01-17 02:55",
+        "arrive": "2027-01-17 09:40",
+        "duration_min": 405,
         "stops": 1
       }
     ],
@@ -212,9 +228,9 @@
     }
   },
   "CCJ-DEL-2027-01-18": {
-    "last": 8662,
+    "last": 8785,
     "lowest": 8662,
-    "checked_at": "2026-12-21 10:24",
+    "checked_at": "2026-12-22 14:21",
     "history": [
       [
         "2026-12-20 10:37",
@@ -227,11 +243,15 @@
       [
         "2026-12-21 10:24",
         8662
+      ],
+      [
+        "2026-12-22 14:21",
+        8785
       ]
     ],
     "top": [
       {
-        "price": 8662,
+        "price": 8785,
         "airline": "Air India Express",
         "flight_no": "IX 5901, IX 1040",
         "depart": "2027-01-18 21:35",
@@ -240,21 +260,21 @@
         "stops": 1
       },
       {
-        "price": 11789,
+        "price": 12572,
         "airline": "IndiGo",
-        "flight_no": "6E 876, 6E 6372",
-        "depart": "2027-01-18 12:25",
-        "arrive": "2027-01-18 18:50",
-        "duration_min": 385,
-        "stops": 1
+        "flight_no": "6E 6072",
+        "depart": "2027-01-18 13:00",
+        "arrive": "2027-01-18 16:05",
+        "duration_min": 185,
+        "stops": 0
       },
       {
-        "price": 11789,
+        "price": 12757,
         "airline": "IndiGo",
-        "flight_no": "6E 6932, 6E 651",
+        "flight_no": "6E 6932, 6E 6045",
         "depart": "2027-01-18 18:20",
-        "arrive": "2027-01-19 00:35",
-        "duration_min": 375,
+        "arrive": "2027-01-19 05:05",
+        "duration_min": 645,
         "stops": 1
       }
     ],
@@ -267,7 +287,7 @@
   "COK-DEL-2027-01-18": {
     "last": 11306,
     "lowest": 11306,
-    "checked_at": "2026-12-21 10:24",
+    "checked_at": "2026-12-22 14:21",
     "history": [
       [
         "2026-12-20 10:37",
@@ -279,6 +299,10 @@
       ],
       [
         "2026-12-21 10:24",
+        11306
+      ],
+      [
+        "2026-12-22 14:21",
         11306
       ]
     ],
@@ -293,21 +317,21 @@
         "stops": 0
       },
       {
+        "price": 11393,
+        "airline": "Air India",
+        "flight_no": "AI 3330, AI 2556",
+        "depart": "2027-01-18 20:30",
+        "arrive": "2027-01-19 02:15",
+        "duration_min": 345,
+        "stops": 1
+      },
+      {
         "price": 11411,
         "airline": "IndiGo",
         "flight_no": "6E 171, 6E 613",
         "depart": "2027-01-18 16:40",
         "arrive": "2027-01-18 22:05",
         "duration_min": 325,
-        "stops": 1
-      },
-      {
-        "price": 11411,
-        "airline": "IndiGo",
-        "flight_no": "6E 6011, 6E 2202",
-        "depart": "2027-01-18 18:40",
-        "arrive": "2027-01-19 00:25",
-        "duration_min": 345,
         "stops": 1
       }
     ],
