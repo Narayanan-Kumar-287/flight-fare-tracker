@@ -317,3 +317,36 @@ No price drop - no alert sent.
 [CCJ-DEL-2027-01-18] skipped (quota saver; last checked 2026-12-23 19:44)
 [COK-DEL-2027-01-18] skipped (quota saver; last checked 2026-12-23 19:44)
 No price drop - no alert sent.
+=== check 2026-12-24 13:15 (manual) ===
+[DEL-CCJ-2027-02-02] now INR 9,111 | last None | lowest seen None
+[DEL-COK-2027-02-02] now INR 11,273 | last None | lowest seen None
+[DEL-CCJ-2027-02-03] now INR 8,466 | last None | lowest seen None
+[DEL-COK-2027-02-03] now INR 11,273 | last None | lowest seen None
+[DEL-CCJ-2027-02-04] now INR 9,271 | last None | lowest seen None
+[DEL-COK-2027-02-04] now INR 11,273 | last None | lowest seen None
+[DEL-CCJ-2027-02-05] now INR 9,271 | last None | lowest seen None
+[DEL-COK-2027-02-05] now INR 11,273 | last None | lowest seen None
+[DEL-CCJ-2027-02-06] now INR 9,271 | last None | lowest seen None
+[DEL-COK-2027-02-06] now INR 11,273 | last None | lowest seen None
+[DEL-CCJ-2027-02-07] now INR 8,768 | last None | lowest seen None
+[DEL-COK-2027-02-07] now INR 11,564 | last None | lowest seen None
+
+Alert:
+Tracking started:
+Delhi (DEL) -> Kozhikode (CCJ) on Tue 02 Feb: INR 9,111
+Delhi (DEL) -> Kochi (COK) on Tue 02 Feb: INR 11,273
+Delhi (DEL) -> Kozhikode (CCJ) on Wed 03 Feb: INR 8,466
+Delhi (DEL) -> Kochi (COK) on Wed 03 Feb: INR 11,273
+Delhi (DEL) -> Kozhikode (CCJ) on Thu 04 Feb: INR 9,271
+Delhi (DEL) -> Kochi (COK) on Thu 04 Feb: INR 11,273
+Delhi (DEL) -> Kozhikode (CCJ) on Fri 05 Feb: INR 9,271
+Delhi (DEL) -> Kochi (COK) on Fri 05 Feb: INR 11,273
+Delhi (DEL) -> Kozhikode (CCJ) on Sat 06 Feb: INR 9,271
+Delhi (DEL) -> Kochi (COK) on Sat 06 Feb: INR 11,273
+Delhi (DEL) -> Kozhikode (CCJ) on Sun 07 Feb: INR 8,768
+Delhi (DEL) -> Kochi (COK) on Sun 07 Feb: INR 11,564
+
+Checked 2026-12-24 13:15.
+  (email) ntfy refused email: {"code":40053,"http":400,"error":"invalid request: anonymous email sending is not allowed","link":"https://ntfy.sh/docs/publish/#e-mail-notifications"}
+
+  (phone) push sent
