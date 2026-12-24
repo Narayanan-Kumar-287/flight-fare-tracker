@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fares to Delhi</title>
+<title>Flight fares</title>
 <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#161615" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -50,7 +50,7 @@ a{color:inherit}
 <main>
   <div class="row">
     <div>
-      <div class="sub">Kozhikode / Kochi → Delhi</div>
+      <div class="sub" id="trip">Delhi → Kozhikode / Kochi</div>
       <h1>Flight fares</h1>
     </div>
     <button class="btn" id="track" onclick="trackNow()">Track now</button>
@@ -87,7 +87,7 @@ a{color:inherit}
       </div>
     </details>
   </div>
-  <p class="small" style="text-align:center;margin-top:16px">Prices from Google Flights. Automatic checks about 07:45, 15:45 and 23:45.</p>
+  <p class="small" style="text-align:center;margin-top:16px">Prices from Google Flights. Checked automatically once a day.</p>
 </main>
 
 <script>
@@ -97,6 +97,9 @@ const REPO = location.pathname.split("/").filter(Boolean)[0] || "flight-fare-tra
 const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
 const NAMES = {CCJ: "Kozhikode", COK: "Kochi", DEL: "Delhi"};
 const COLORS = {CCJ: "var(--ccj)", COK: "var(--cok)"};
+// Colour and label each fare by its Kerala airport, whichever direction the trip goes.
+const local = r => r.origin === "DEL" ? r.dest : r.origin;
+const nm = c => esc(NAMES[c] || c);
 const inr = n => "₹" + Math.round(n).toLocaleString("en-IN");
 const tok = () => localStorage.getItem("ghTok") || "";
 let lastStamp = "";
@@ -174,25 +177,30 @@ function render(state, quota, log) {
       <div class="big">${inr(best.last)}</div>
       <span class="chip">${esc(fmtDate(best.date))}</span>
     </div>
-    <div style="margin-top:6px"><span class="dot" style="background:${COLORS[best.origin]}"></span>${esc(NAMES[best.origin] || best.origin)} → Delhi</div>
+    <div style="margin-top:6px"><span class="dot" style="background:${COLORS[local(best)]}"></span>${nm(best.origin)} → ${nm(best.dest)}</div>
     <div class="small">${flightLine((best.top || [])[0]) || "Details appear after the next check"}</div>` : `<div class="sub">No fares yet</div>`;
+
+  if (live.length) {
+    const names = k => [...new Set(live.map(r => nm(r[k])))].sort().reverse().join(" / ");
+    document.getElementById("trip").innerHTML = `${names("origin")} → ${names("dest")}`;
+  }
 
   const byDate = {};
   for (const r of live) (byDate[r.date] ||= []).push(r);
   document.getElementById("dates").innerHTML = Object.keys(byDate).sort().map(date => {
-    const rs = byDate[date].sort((a, b) => a.origin.localeCompare(b.origin));
+    const rs = byDate[date].sort((a, b) => local(a).localeCompare(local(b)));
     const rows = rs.map(r => {
       const h = r.history || [], prev = h.length > 1 ? h[h.length - 2][1] : null;
       const ch = prev == null ? "" : r.last < prev ? `<span class="down">▼ ${inr(prev - r.last)}</span>` : r.last > prev ? `<span class="up">▲ ${inr(r.last - prev)}</span>` : "no change";
       const flights = (r.top || []).map(f => `<div class="flight">${inr(f.price)} · ${flightLine(f)}</div>`).join("");
       return `<div class="route">
-        <div><span class="dot" style="background:${COLORS[r.origin]}"></span><b>${esc(NAMES[r.origin] || r.origin)}</b>
+        <div><span class="dot" style="background:${COLORS[local(r)]}"></span><b>${nm(r.origin)} → ${nm(r.dest)}</b>
           <div class="small">${ch}${ch ? " · " : ""}low ${inr(r.lowest)}</div></div>
         <div class="price">${inr(r.last)}</div>
         ${flights ? `<details style="grid-column:1/-1"><summary>Flight options ▾</summary>${flights}</details>` : ""}
       </div>`;
     }).join("");
-    const series = rs.map(r => ({color: COLORS[r.origin], points: (r.history || []).map(([t, v]) => ({t: +new Date(t.replace(" ", "T") + ":00+05:30"), v}))}));
+    const series = rs.map(r => ({color: COLORS[local(r)], points: (r.history || []).map(([t, v]) => ({t: +new Date(t.replace(" ", "T") + ":00+05:30"), v}))}));
     return `<div class="card"><div class="row"><h2>${esc(fmtDate(date))}</h2><span class="small">${esc(date.slice(0, 4))}</span></div>${rows}${chart(series)}</div>`;
   }).join("");
 

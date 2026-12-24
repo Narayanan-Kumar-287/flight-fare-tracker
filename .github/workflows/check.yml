@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Check every date now (uses 2 searches per date)"
+        description: "Check every date now (uses 1 search per date)"
         type: boolean
         default: true
 
@@ -27,13 +27,13 @@ jobs:
       TZ: Asia/Kolkata
       STATE_PATH: docs/state.json
       # Trip settings (not secret)
-      ORIGINS: CCJ,COK
-      DESTINATION: DEL
-      TRAVEL_DATE: "2027-01-18"
-      TRAVEL_DATES: "2027-01-16,2027-01-17,2027-01-18"
+      ORIGINS: DEL
+      DESTINATION: CCJ,COK
+      TRAVEL_DATE: "2027-02-02"
+      TRAVEL_DATES: "2027-02-02,2027-02-03,2027-02-04,2027-02-05,2027-02-06,2027-02-07"
       CURRENCY: INR
       MIN_DROP: "100"
-      SLOW_UNTIL: "2027-01-10"
+      SLOW_UNTIL: "2027-02-07"  # once a day throughout: 6 searches a day
       SLOW_EVERY_HOURS: "24"
       EMAIL_VIA: ntfy
       # Keys (set in GitHub > Settings > Secrets and variables > Actions)

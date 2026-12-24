@@ -1,7 +1,7 @@
 """
-Flight price alert: Kozhikode (CCJ) / Kochi (COK) -> Delhi (DEL)
+Flight price alert: Delhi (DEL) -> Kozhikode (CCJ) / Kochi (COK)
 
-Checks Google Flights prices (via SerpApi) for each route on the travel date,
+Checks Google Flights prices (via SerpApi) for each route and travel date,
 remembers the lowest fare seen so far, and when the fare drops it sends:
   * a push notification to your phone (ntfy app - free, no account needed)
   * an email to your Gmail (via Gmail SMTP + App Password)
@@ -48,12 +48,12 @@ def load_config() -> dict:
         "TARGET_PRICE", "MIN_DROP", "NTFY_TOPIC", "GMAIL_ADDRESS",
         "GMAIL_APP_PASSWORD", "ALERT_EMAIL_TO", "EMAIL_VIA", "NTFY_TOKEN",
     ]:
-        v = os.environ.get(k, "").replace("﻿", "").strip()
+        v = os.environ.get(k, "").replace("\ufeff", "").strip()
         if v:
             cfg[k] = v
-    cfg.setdefault("ORIGINS", "CCJ,COK")
-    cfg.setdefault("DESTINATION", "DEL")
-    cfg.setdefault("TRAVEL_DATE", "2027-01-22")
+    cfg.setdefault("ORIGINS", "DEL")
+    cfg.setdefault("DESTINATION", "CCJ,COK")
+    cfg.setdefault("TRAVEL_DATE", "2027-02-02")
     cfg.setdefault("CURRENCY", "INR")
     cfg.setdefault("MIN_DROP", "100")
     cfg.setdefault("TRAVEL_DATES", cfg["TRAVEL_DATE"])
@@ -61,8 +61,12 @@ def load_config() -> dict:
 
 
 def travel_dates(cfg: dict) -> list[str]:
-    """All travel dates from config, sorted; e.g. 2027-01-19,2027-01-20,2027-01-22."""
+    """All travel dates from config, sorted; e.g. 2027-02-02,2027-02-03."""
     return sorted({d.strip() for d in cfg["TRAVEL_DATES"].split(",") if d.strip()})
+
+
+def airports(value: str) -> list[str]:
+    return [a.strip().upper() for a in value.split(",") if a.strip()]
 
 
 AIRPORT_NAMES = {"CCJ": "Kozhikode", "COK": "Kochi", "DEL": "Delhi"}
@@ -73,12 +77,14 @@ def name(code: str) -> str:
 
 
 # --------------------------------------------------------------------------- prices
-def fetch_flights(cfg: dict, origin: str, date: str) -> list[dict]:
-    """Return a list of {price, airline, flight_no, depart, arrive, duration, stops}."""
+def fetch_flights(cfg: dict, date: str) -> list[dict]:
+    """All flights on a date between any ORIGINS and DESTINATION airports, cheapest first.
+
+    Google Flights accepts several airports at once, so this costs one search per date."""
     params = {
         "engine": "google_flights",
-        "departure_id": origin,
-        "arrival_id": cfg["DESTINATION"],
+        "departure_id": ",".join(airports(cfg["ORIGINS"])),
+        "arrival_id": ",".join(airports(cfg["DESTINATION"])),
         "outbound_date": date,
         "type": "2",  # one-way
         "currency": cfg["CURRENCY"],
@@ -90,7 +96,7 @@ def fetch_flights(cfg: dict, origin: str, date: str) -> list[dict]:
     with urllib.request.urlopen(url, timeout=60) as r:
         data = json.load(r)
     if "error" in data:
-        raise RuntimeError(f"SerpApi error for {origin} on {date}: {data['error']}")
+        raise RuntimeError(f"SerpApi error for {date}: {data['error']}")
 
     results = []
     for opt in data.get("best_flights", []) + data.get("other_flights", []):
@@ -98,6 +104,8 @@ def fetch_flights(cfg: dict, origin: str, date: str) -> list[dict]:
             continue
         legs = opt["flights"]
         results.append({
+            "from": legs[0].get("departure_airport", {}).get("id", ""),
+            "to": legs[-1].get("arrival_airport", {}).get("id", ""),
             "price": int(opt["price"]),
             "airline": " + ".join(dict.fromkeys(l.get("airline", "?") for l in legs)),
             "flight_no": ", ".join(l.get("flight_number", "") for l in legs),
@@ -109,17 +117,17 @@ def fetch_flights(cfg: dict, origin: str, date: str) -> list[dict]:
     return sorted(results, key=lambda f: f["price"])
 
 
-def mock_flights(origin: str, date: str = "") -> list[dict]:
+def mock_flights(cfg: dict, date: str) -> list[dict]:
     import random
-    base = 5200 if origin == "CCJ" else 4700
     return sorted(
         [{
-            "price": base + random.randint(-900, 900),
+            "from": o, "to": d,
+            "price": 5000 + random.randint(-900, 900),
             "airline": random.choice(["IndiGo", "Air India", "Air India Express", "Akasa Air"]),
             "flight_no": f"6E {random.randint(100, 999)}",
-            "depart": "2027-01-22 06:10", "arrive": "2027-01-22 09:35",
+            "depart": f"{date} 06:10", "arrive": f"{date} 09:35",
             "duration_min": 205, "stops": 0,
-        } for _ in range(4)],
+        } for o in airports(cfg["ORIGINS"]) for d in airports(cfg["DESTINATION"]) for _ in range(4)],
         key=lambda f: f["price"],
     )
 
@@ -129,15 +137,13 @@ def email_via_ntfy(cfg: dict) -> bool:
     return cfg.get("EMAIL_VIA", "").strip().lower() == "ntfy"
 
 
-def send_phone(cfg: dict, title: str, body: str, high: bool = True) -> None:
+def send_phone(cfg: dict, title: str, body: str, high: bool = True, link: str = "") -> None:
     """Push to the ntfy app; with EMAIL_VIA=ntfy, ntfy also emails the alert."""
     topic = cfg.get("NTFY_TOPIC")
     if not topic:
         print("  (phone) NTFY_TOPIC not set - skipping push")
         return
-    origin = cfg["ORIGINS"].split(",")[0].strip()
-    link = ("https://www.google.com/travel/flights?q=" + urllib.parse.quote(
-        f"one way flights from {origin} to {cfg['DESTINATION']} on {travel_dates(cfg)[0]}"))
+    link = link or "https://www.google.com/travel/flights"
     headers = {
         "Title": title.encode("ascii", "ignore").decode(),
         "Priority": "high" if high else "default",
@@ -183,8 +189,8 @@ def send_email(cfg: dict, subject: str, body: str) -> None:
     print(f"  (gmail) email sent to {to}")
 
 
-def notify(cfg: dict, title: str, body: str) -> None:
-    for fn in (lambda: send_phone(cfg, title, body), lambda: send_email(cfg, title, body)):
+def notify(cfg: dict, title: str, body: str, link: str = "") -> None:
+    for fn in (lambda: send_phone(cfg, title, body, link=link), lambda: send_email(cfg, title, body)):
         try:
             fn()
         except Exception as e:  # one channel failing shouldn't block the other
@@ -192,6 +198,11 @@ def notify(cfg: dict, title: str, body: str) -> None:
 
 
 # --------------------------------------------------------------------------- main
+def search_link(origin: str, dest: str, date: str) -> str:
+    return "https://www.google.com/travel/flights?q=" + urllib.parse.quote(
+        f"one way flights from {origin} to {dest} on {date}")
+
+
 def fmt_flight(f: dict, cur: str) -> str:
     dur = f"{f['duration_min'] // 60}h{f['duration_min'] % 60:02d}m" if f.get("duration_min") else ""
     stops = "non-stop" if f["stops"] == 0 else f"{f['stops']} stop(s)"
@@ -220,11 +231,10 @@ def main() -> int:
     args = ap.parse_args()
     cfg = load_config()
     cur = cfg["CURRENCY"]
-    dest = cfg["DESTINATION"]
 
     if args.test_alert:
         notify(cfg, "Flight alert test",
-               "If you can read this, alerts for your CCJ/COK -> DEL trip are working.")
+               "If you can read this, flight price alerts are working.")
         return 0
 
     now_dt = dt.datetime.now()
@@ -247,21 +257,24 @@ def main() -> int:
     min_drop = int(cfg["MIN_DROP"])
     now = now_dt.strftime("%Y-%m-%d %H:%M")
     print(f"=== check {now}{' (manual)' if args.force else ''} ===")
-    alerts, drops = [], []
-    origins = [o.strip().upper() for o in cfg["ORIGINS"].split(",") if o.strip()]
+    started, alerts, drops = [], [], []
+    pairs = [(o, d) for o in airports(cfg["ORIGINS"]) for d in airports(cfg["DESTINATION"])]
 
     for date in dates:
-        for origin in origins:
+        # One search covers every airport pair, so the most recent check decides if the date is due.
+        checked = max((state.get(f"{o}-{d}-{date}", {}).get("checked_at", "") for o, d in pairs), default="")
+        if not (args.force or args.mock or args.check_only or due(cfg, {"checked_at": checked}, now_dt)):
+            print(f"[{date}] skipped (quota saver; last checked {checked})")
+            continue
+        try:
+            found = mock_flights(cfg, date) if args.mock else fetch_flights(cfg, date)
+        except Exception as e:
+            print(f"[{date}] could not fetch prices: {e}")
+            continue
+        for origin, dest in pairs:
             route = f"{origin}-{dest}-{date}"
             prev = state.get(route, {})
-            if not (args.force or args.mock or args.check_only or due(cfg, prev, now_dt)):
-                print(f"[{route}] skipped (quota saver; last checked {prev.get('checked_at')})")
-                continue
-            try:
-                flights = mock_flights(origin, date) if args.mock else fetch_flights(cfg, origin, date)
-            except Exception as e:
-                print(f"[{route}] could not fetch prices: {e}")
-                continue
+            flights = [f for f in found if f["from"] == origin and f["to"] == dest]
             if not flights:
                 print(f"[{route}] no flights found")
                 continue
@@ -282,14 +295,18 @@ def main() -> int:
                 prev["target_hit_at"] = best["price"]
 
             if reasons:
-                if "tracking started" not in reasons:
-                    drops.append(best["price"])
-                top3 = "\n".join("  " + fmt_flight(f, cur) for f in flights[:3])
-                alerts.append(
-                    f"{name(origin)} -> {name(dest)} on {dt.date.fromisoformat(date):%a %d %b}\n"
-                    f"Cheapest now: {cur} {best['price']:,}  ({'; '.join(reasons)})\n"
-                    f"Top options:\n{top3}"
-                )
+                head = f"{name(origin)} -> {name(dest)} on {dt.date.fromisoformat(date):%a %d %b}"
+                if reasons == ["tracking started"]:
+                    # Kept to one line: ntfy turns messages over 4 KB into a file attachment.
+                    started.append(f"{head}: {cur} {best['price']:,}")
+                else:
+                    drops.append((best["price"], origin, dest, date))
+                    top3 = "\n".join("  " + fmt_flight(f, cur) for f in flights[:3])
+                    alerts.append(
+                        f"{head}\n"
+                        f"Cheapest now: {cur} {best['price']:,}  ({'; '.join(reasons)})\n"
+                        f"Top options:\n{top3}"
+                    )
 
             state[route] = {
                 **prev,
@@ -305,17 +322,22 @@ def main() -> int:
     if not args.check_only:
         state_file.write_text(json.dumps(state, indent=2))
 
-    if alerts:
+    if alerts or started:
+        link = ""
         if drops:
-            title = f"Flight price drop: Delhi from {cur} {min(drops):,}"
+            price, o, d, date = min(drops)
+            title = f"Fare drop: {AIRPORT_NAMES.get(o, o)} to {AIRPORT_NAMES.get(d, d)} {cur} {price:,}"
+            link = search_link(o, d, date)
         else:
             title = "Flight tracking started for new dates"
-        body = "\n\n".join(alerts) + f"\n\nChecked {now}. Book: https://www.google.com/travel/flights"
+        if started:
+            alerts.append("Tracking started:\n" + "\n".join(started))
+        body = "\n\n".join(alerts) + f"\n\nChecked {now}."
         print("\nAlert:\n" + body)
         if args.mock or args.check_only:
             print("\n(test run: no alerts sent)")
         else:
-            notify(cfg, title, body)
+            notify(cfg, title, body, link)
     else:
         print("No price drop - no alert sent.")
     return 0

@@ -1,9 +1,9 @@
 # Flight fare tracker
 
-Watches Google Flights fares (via SerpApi) for Kozhikode (CCJ) / Kochi (COK) → Delhi (DEL)
+Watches Google Flights fares (via SerpApi) for Delhi (DEL) → Kozhikode (CCJ) / Kochi (COK)
 and sends a phone notification (ntfy) when a fare drops.
 
-- **Checks** run in GitHub Actions ([`check.yml`](.github/workflows/check.yml)), three times a day
+- **Checks** run in GitHub Actions ([`check.yml`](.github/workflows/check.yml)), with each date looked up once a day
   and on demand ("Run workflow"). A quota saver keeps usage within the SerpApi free plan.
 - **Dashboard**: `docs/` is served by GitHub Pages: current fares, price history and a Track now button.
   On a phone, open it and choose *Add to Home screen*.
