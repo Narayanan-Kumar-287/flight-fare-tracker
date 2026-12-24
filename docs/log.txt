@@ -350,3 +350,17 @@ Checked 2026-12-24 13:15.
   (email) ntfy refused email: {"code":40053,"http":400,"error":"invalid request: anonymous email sending is not allowed","link":"https://ntfy.sh/docs/publish/#e-mail-notifications"}
 
   (phone) push sent
+=== check 2026-12-24 13:18 (manual) ===
+[DEL-CCJ-2027-02-02] now INR 9,111 | last 9111 | lowest seen 9111
+[DEL-COK-2027-02-02] now INR 11,273 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-03] now INR 8,466 | last 8466 | lowest seen 8466
+[DEL-COK-2027-02-03] now INR 11,273 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-04] now INR 9,271 | last 9271 | lowest seen 9271
+[DEL-COK-2027-02-04] now INR 11,273 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-05] now INR 9,271 | last 9271 | lowest seen 9271
+[DEL-COK-2027-02-05] now INR 11,273 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-06] now INR 9,271 | last 9271 | lowest seen 9271
+[DEL-COK-2027-02-06] now INR 11,273 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-07] now INR 8,768 | last 8768 | lowest seen 8768
+[DEL-COK-2027-02-07] now INR 11,564 | last 11564 | lowest seen 11564
+No price drop - no alert sent.
