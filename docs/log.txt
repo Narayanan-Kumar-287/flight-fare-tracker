@@ -1,12 +1,4 @@
 
-Alert:
-Kochi (COK) -> Delhi (DEL) on Tue 19 Jan
-Cheapest now: INR 10,601  (new lowest price (was INR 11,148, down INR 547))
-Top options:
-  INR 10,601  Air India AI 3330, AI 2556  20:30 -> 02:15  5h45m 1 stop(s)
-  INR 11,148  IndiGo 6E 553, 6E 6202  08:30 -> 14:00  5h30m 1 stop(s)
-  INR 11,148  IndiGo 6E 6392, 6E 2384  20:05 -> 01:55  5h50m 1 stop(s)
-
 Kochi (COK) -> Delhi (DEL) on Wed 20 Jan
 Cheapest now: INR 10,617  (new lowest price (was INR 11,148, down INR 531))
 Top options:
@@ -398,3 +390,11 @@ Checked 2026-12-25 14:29.
   (email) ntfy refused email: {"code":40053,"http":400,"error":"invalid request: anonymous email sending is not allowed","link":"https://ntfy.sh/docs/publish/#e-mail-notifications"}
 
   (phone) push sent
+=== check 2026-12-25 22:43 ===
+[2027-02-02] skipped (quota saver; last checked 2026-12-25 14:29)
+[2027-02-03] skipped (quota saver; last checked 2026-12-25 14:29)
+[2027-02-04] skipped (quota saver; last checked 2026-12-25 14:29)
+[2027-02-05] skipped (quota saver; last checked 2026-12-25 14:29)
+[2027-02-06] skipped (quota saver; last checked 2026-12-25 14:29)
+[2027-02-07] skipped (quota saver; last checked 2026-12-25 14:29)
+No price drop - no alert sent.
