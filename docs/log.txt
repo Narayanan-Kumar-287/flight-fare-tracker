@@ -1,75 +1,3 @@
-﻿[CCJ-DEL] now INR 9,510 | last 9510 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 9,510 | last 9510 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,217 | last 9510 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,217 | last 10217 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,217 | last 10217 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,217 | last 10217 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,217 | last 10217 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,217 | last 10217 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,217 | last 10217 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,217 | last 10217 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-No price drop - no alert sent.
-[CCJ-DEL] now INR 10,040 | last 10217 | lowest seen 9510
-[COK-DEL] now INR 11,519 | last 11519 | lowest seen 11519
-
-Sending alert:
-Kozhikode (CCJ) -> Delhi (DEL) on 2027-01-22
-Cheapest now: INR 10,040  (price dropped since last check (was INR 10,217))
-Top options:
-  INR 10,040  IndiGo 6E 6072  13:00 -> 16:05  3h05m non-stop
-  INR 13,450  IndiGo 6E 153, 6E 809  08:15 -> 15:00  6h45m 1 stop(s)
-  INR 14,781  IndiGo 6E 6932, 6E 651  18:20 -> 00:35  6h15m 1 stop(s)
-
-Checked 2026-12-16 00:12. Book: https://www.google.com/travel/flights
-  (email) ntfy refused email: {"code":40053,"http":400,"error":"invalid request: anonymous email sending is not allowed","link":"https://ntfy.sh/docs/publish/#e-mail-notifications"}
-
-  (phone) push sent
-[CCJ-DEL-2027-01-19] skipped (quota saver; last checked 2026-12-16 00:38)
-[COK-DEL-2027-01-19] skipped (quota saver; last checked 2026-12-16 00:38)
-[CCJ-DEL-2027-01-20] skipped (quota saver; last checked 2026-12-16 00:38)
-[COK-DEL-2027-01-20] skipped (quota saver; last checked 2026-12-16 00:38)
-[CCJ-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-16 00:38)
-[COK-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-16 00:38)
-No price drop - no alert sent.
-[CCJ-DEL-2027-01-19] skipped (quota saver; last checked 2026-12-16 10:27)
-[COK-DEL-2027-01-19] skipped (quota saver; last checked 2026-12-16 10:27)
-[CCJ-DEL-2027-01-20] skipped (quota saver; last checked 2026-12-16 10:27)
-[COK-DEL-2027-01-20] skipped (quota saver; last checked 2026-12-16 10:27)
-[CCJ-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-16 10:27)
-[COK-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-16 10:27)
-No price drop - no alert sent.
-[CCJ-DEL-2027-01-19] skipped (quota saver; last checked 2026-12-16 10:27)
-[COK-DEL-2027-01-19] skipped (quota saver; last checked 2026-12-16 10:27)
-[CCJ-DEL-2027-01-20] skipped (quota saver; last checked 2026-12-16 10:27)
-[COK-DEL-2027-01-20] skipped (quota saver; last checked 2026-12-16 10:27)
-[CCJ-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-16 10:27)
-[COK-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-16 10:27)
-No price drop - no alert sent.
-[CCJ-DEL-2027-01-19] now INR 8,237 | last 8237 | lowest seen 8237
-[COK-DEL-2027-01-19] now INR 10,601 | last 11148 | lowest seen 11148
-[CCJ-DEL-2027-01-20] now INR 8,715 | last 8715 | lowest seen 8715
-[COK-DEL-2027-01-20] now INR 10,617 | last 11148 | lowest seen 11148
-[CCJ-DEL-2027-01-22] now INR 9,333 | last 10040 | lowest seen 9510
-[COK-DEL-2027-01-22] now INR 11,306 | last 11306 | lowest seen 11306
 
 Alert:
 Kochi (COK) -> Delhi (DEL) on Tue 19 Jan
@@ -388,3 +316,85 @@ No price drop - no alert sent.
 [2027-02-06] skipped (quota saver; last checked 2026-12-24 13:18)
 [2027-02-07] skipped (quota saver; last checked 2026-12-24 13:18)
 No price drop - no alert sent.
+=== check 2026-12-25 14:29 ===
+[DEL-CCJ-2027-02-02] now INR 9,111 | last 9111 | lowest seen 9111
+[DEL-COK-2027-02-02] now INR 10,824 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-03] now INR 8,466 | last 8466 | lowest seen 8466
+[DEL-COK-2027-02-03] now INR 10,824 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-04] now INR 8,466 | last 9271 | lowest seen 9271
+[DEL-COK-2027-02-04] now INR 10,824 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-05] now INR 8,847 | last 9271 | lowest seen 9271
+[DEL-COK-2027-02-05] now INR 10,824 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-06] now INR 8,847 | last 9271 | lowest seen 9271
+[DEL-COK-2027-02-06] now INR 10,824 | last 11273 | lowest seen 11273
+[DEL-CCJ-2027-02-07] now INR 9,978 | last 8768 | lowest seen 8768
+[DEL-COK-2027-02-07] now INR 10,824 | last 11564 | lowest seen 11564
+
+Alert:
+Delhi (DEL) -> Kochi (COK) on Tue 02 Feb
+Cheapest now: INR 10,824  (new lowest price (was INR 11,273, down INR 449))
+Top options:
+  INR 10,824  IndiGo 6E 6262  17:55 -> 21:05  3h10m non-stop
+  INR 11,974  Air India AI 2637  20:55 -> 00:05  3h10m non-stop
+  INR 11,990  Air India Express IX 1463, IX 1685  17:40 -> 07:15  13h35m 1 stop(s)
+
+Delhi (DEL) -> Kochi (COK) on Wed 03 Feb
+Cheapest now: INR 10,824  (new lowest price (was INR 11,273, down INR 449))
+Top options:
+  INR 10,824  IndiGo 6E 5195  09:40 -> 12:50  3h10m non-stop
+  INR 11,456  IndiGo 6E 6262  17:55 -> 21:05  3h10m non-stop
+  INR 12,082  Air India Express IX 2233  06:05 -> 09:10  3h05m non-stop
+
+Delhi (DEL) -> Kozhikode (CCJ) on Thu 04 Feb
+Cheapest now: INR 8,466  (new lowest price (was INR 9,271, down INR 805))
+Top options:
+  INR 8,466  IndiGo 6E 6814, 6E 2601  07:00 -> 12:25  5h25m 1 stop(s)
+  INR 9,137  IndiGo 6E 2329, 6E 152  14:20 -> 20:15  5h55m 1 stop(s)
+  INR 9,271  IndiGo 6E 6071  14:40 -> 17:45  3h05m non-stop
+
+Delhi (DEL) -> Kochi (COK) on Thu 04 Feb
+Cheapest now: INR 10,824  (new lowest price (was INR 11,273, down INR 449))
+Top options:
+  INR 10,824  IndiGo 6E 6262  17:55 -> 21:05  3h10m non-stop
+  INR 11,974  Air India AI 2637  20:55 -> 00:05  3h10m non-stop
+  INR 11,990  Air India Express IX 1463, IX 1685  17:40 -> 07:15  13h35m 1 stop(s)
+
+Delhi (DEL) -> Kozhikode (CCJ) on Fri 05 Feb
+Cheapest now: INR 8,847  (new lowest price (was INR 9,271, down INR 424))
+Top options:
+  INR 8,847  IndiGo 6E 6814, 6E 2601  07:00 -> 12:25  5h25m 1 stop(s)
+  INR 9,271  IndiGo 6E 6071  14:40 -> 17:45  3h05m non-stop
+  INR 9,529  IndiGo 6E 6217, 6E 875  16:20 -> 23:50  7h30m 1 stop(s)
+
+Delhi (DEL) -> Kochi (COK) on Fri 05 Feb
+Cheapest now: INR 10,824  (new lowest price (was INR 11,273, down INR 449))
+Top options:
+  INR 10,824  IndiGo 6E 5195  09:40 -> 12:50  3h10m non-stop
+  INR 10,824  IndiGo 6E 6262  17:55 -> 21:05  3h10m non-stop
+  INR 11,974  Air India AI 2637  20:55 -> 00:05  3h10m non-stop
+
+Delhi (DEL) -> Kozhikode (CCJ) on Sat 06 Feb
+Cheapest now: INR 8,847  (new lowest price (was INR 9,271, down INR 424))
+Top options:
+  INR 8,847  IndiGo 6E 6814, 6E 2601  07:00 -> 12:25  5h25m 1 stop(s)
+  INR 9,271  IndiGo 6E 6071  14:40 -> 17:45  3h05m non-stop
+  INR 9,529  IndiGo 6E 6212, 6E 875  14:50 -> 23:50  9h00m 1 stop(s)
+
+Delhi (DEL) -> Kochi (COK) on Sat 06 Feb
+Cheapest now: INR 10,824  (new lowest price (was INR 11,273, down INR 449))
+Top options:
+  INR 10,824  IndiGo 6E 5195  09:40 -> 12:50  3h10m non-stop
+  INR 10,824  IndiGo 6E 6262  17:55 -> 21:05  3h10m non-stop
+  INR 11,974  Air India AI 2637  20:55 -> 00:05  3h10m non-stop
+
+Delhi (DEL) -> Kochi (COK) on Sun 07 Feb
+Cheapest now: INR 10,824  (new lowest price (was INR 11,564, down INR 740))
+Top options:
+  INR 10,824  IndiGo 6E 5195  09:40 -> 12:50  3h10m non-stop
+  INR 10,824  IndiGo 6E 6262  17:55 -> 21:05  3h10m non-stop
+  INR 11,974  Air India AI 2637  20:55 -> 00:05  3h10m non-stop
+
+Checked 2026-12-25 14:29.
+  (email) ntfy refused email: {"code":40053,"http":400,"error":"invalid request: anonymous email sending is not allowed","link":"https://ntfy.sh/docs/publish/#e-mail-notifications"}
+
+  (phone) push sent
