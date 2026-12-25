@@ -1,18 +1,4 @@
 
-Kochi (COK) -> Delhi (DEL) on Wed 20 Jan
-Cheapest now: INR 10,617  (new lowest price (was INR 11,148, down INR 531))
-Top options:
-  INR 10,617  Air India AI 3330, AI 2556  20:30 -> 02:15  5h45m 1 stop(s)
-  INR 10,617  Air India AI 2652, AI 2952  00:50 -> 13:35  12h45m 1 stop(s)
-  INR 11,138  Air India AI 2856, AI 2408  16:15 -> 21:50  5h35m 1 stop(s)
-
-Kozhikode (CCJ) -> Delhi (DEL) on Fri 22 Jan
-Cheapest now: INR 9,333  (new lowest price (was INR 9,510, down INR 177))
-Top options:
-  INR 9,333  IndiGo 6E 6072  13:00 -> 16:05  3h05m non-stop
-  INR 13,715  IndiGo 6E 153, 6E 809  08:15 -> 15:00  6h45m 1 stop(s)
-  INR 14,563  IndiGo 6E 153, 6E 2328  08:15 -> 13:25  5h10m 1 stop(s)
-
 Checked 2026-12-19 11:13. Book: https://www.google.com/travel/flights
   (email) ntfy refused email: {"code":40053,"http":400,"error":"invalid request: anonymous email sending is not allowed","link":"https://ntfy.sh/docs/publish/#e-mail-notifications"}
 
@@ -397,4 +383,18 @@ Checked 2026-12-25 14:29.
 [2027-02-05] skipped (quota saver; last checked 2026-12-25 14:29)
 [2027-02-06] skipped (quota saver; last checked 2026-12-25 14:29)
 [2027-02-07] skipped (quota saver; last checked 2026-12-25 14:29)
+No price drop - no alert sent.
+=== check 2026-12-25 23:54 (manual) ===
+[DEL-CCJ-2027-02-02] now INR 9,111 | last 9111 | lowest seen 9111
+[DEL-COK-2027-02-02] now INR 10,824 | last 10824 | lowest seen 10824
+[DEL-CCJ-2027-02-03] now INR 8,466 | last 8466 | lowest seen 8466
+[DEL-COK-2027-02-03] now INR 10,824 | last 10824 | lowest seen 10824
+[DEL-CCJ-2027-02-04] now INR 8,466 | last 8466 | lowest seen 8466
+[DEL-COK-2027-02-04] now INR 10,824 | last 10824 | lowest seen 10824
+[DEL-CCJ-2027-02-05] now INR 8,847 | last 8847 | lowest seen 8847
+[DEL-COK-2027-02-05] now INR 10,824 | last 10824 | lowest seen 10824
+[DEL-CCJ-2027-02-06] now INR 8,847 | last 8847 | lowest seen 8847
+[DEL-COK-2027-02-06] now INR 10,824 | last 10824 | lowest seen 10824
+[DEL-CCJ-2027-02-07] now INR 9,978 | last 9978 | lowest seen 8768
+[DEL-COK-2027-02-07] now INR 10,824 | last 10824 | lowest seen 10824
 No price drop - no alert sent.
