@@ -1,11 +1,3 @@
-
-Checked 2026-12-19 11:13. Book: https://www.google.com/travel/flights
-  (email) ntfy refused email: {"code":40053,"http":400,"error":"invalid request: anonymous email sending is not allowed","link":"https://ntfy.sh/docs/publish/#e-mail-notifications"}
-
-  (phone) push sent
-[CCJ-DEL-2027-01-19] skipped (quota saver; last checked 2026-12-19 11:13)
-[COK-DEL-2027-01-19] skipped (quota saver; last checked 2026-12-19 11:13)
-[CCJ-DEL-2027-01-20] skipped (quota saver; last checked 2026-12-19 11:13)
 [COK-DEL-2027-01-20] skipped (quota saver; last checked 2026-12-19 11:13)
 [CCJ-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-19 11:13)
 [COK-DEL-2027-01-22] skipped (quota saver; last checked 2026-12-19 11:13)
@@ -397,4 +389,12 @@ No price drop - no alert sent.
 [DEL-COK-2027-02-06] now INR 10,824 | last 10824 | lowest seen 10824
 [DEL-CCJ-2027-02-07] now INR 9,978 | last 9978 | lowest seen 8768
 [DEL-COK-2027-02-07] now INR 10,824 | last 10824 | lowest seen 10824
+No price drop - no alert sent.
+=== check 2026-12-26 04:22 ===
+[2027-02-02] skipped (quota saver; last checked 2026-12-25 23:54)
+[2027-02-03] skipped (quota saver; last checked 2026-12-25 23:54)
+[2027-02-04] skipped (quota saver; last checked 2026-12-25 23:54)
+[2027-02-05] skipped (quota saver; last checked 2026-12-25 23:54)
+[2027-02-06] skipped (quota saver; last checked 2026-12-25 23:54)
+[2027-02-07] skipped (quota saver; last checked 2026-12-25 23:54)
 No price drop - no alert sent.
