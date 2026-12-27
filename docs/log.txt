@@ -1,11 +1,3 @@
-[COK-DEL-2027-01-20] could not fetch prices: HTTP Error 401: Unauthorized
-[CCJ-DEL-2027-01-22] could not fetch prices: HTTP Error 401: Unauthorized
-[COK-DEL-2027-01-22] could not fetch prices: HTTP Error 401: Unauthorized
-No price drop - no alert sent.
-=== check 2026-12-20 10:39 (manual) ===
-[CCJ-DEL-2027-01-16] could not fetch prices: HTTP Error 401: Unauthorized
-[COK-DEL-2027-01-16] could not fetch prices: HTTP Error 401: Unauthorized
-[CCJ-DEL-2027-01-17] could not fetch prices: HTTP Error 401: Unauthorized
 [COK-DEL-2027-01-17] could not fetch prices: HTTP Error 401: Unauthorized
 [CCJ-DEL-2027-01-18] could not fetch prices: HTTP Error 401: Unauthorized
 [COK-DEL-2027-01-18] could not fetch prices: HTTP Error 401: Unauthorized
@@ -397,4 +389,12 @@ No price drop - no alert sent.
 [DEL-COK-2027-02-06] now INR 10,824 | last 10824 | lowest seen 10824
 [DEL-CCJ-2027-02-07] now INR 9,978 | last 9978 | lowest seen 8768
 [DEL-COK-2027-02-07] now INR 10,824 | last 10824 | lowest seen 10824
+No price drop - no alert sent.
+=== check 2026-12-27 14:18 ===
+[2027-02-02] skipped (quota saver; last checked 2026-12-27 03:17)
+[2027-02-03] skipped (quota saver; last checked 2026-12-27 03:17)
+[2027-02-04] skipped (quota saver; last checked 2026-12-27 03:17)
+[2027-02-05] skipped (quota saver; last checked 2026-12-27 03:17)
+[2027-02-06] skipped (quota saver; last checked 2026-12-27 03:17)
+[2027-02-07] skipped (quota saver; last checked 2026-12-27 03:17)
 No price drop - no alert sent.
