@@ -2,7 +2,7 @@
   "DEL-CCJ-2027-02-02": {
     "last": 9111,
     "lowest": 9111,
-    "checked_at": "2026-12-28 03:44",
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -27,6 +27,10 @@
       [
         "2026-12-28 03:44",
         9111
+      ],
+      [
+        "2026-12-29 15:01",
+        9111
       ]
     ],
     "top": [
@@ -46,21 +50,21 @@
         "to": "CCJ",
         "price": 9137,
         "airline": "IndiGo",
-        "flight_no": "6E 2329, 6E 152",
-        "depart": "2027-02-02 14:20",
+        "flight_no": "6E 176, 6E 152",
+        "depart": "2027-02-02 13:15",
         "arrive": "2027-02-02 20:15",
-        "duration_min": 355,
+        "duration_min": 420,
         "stops": 1
       },
       {
         "from": "DEL",
         "to": "CCJ",
-        "price": 9820,
-        "airline": "IndiGo",
-        "flight_no": "6E 6212, 6E 6684",
-        "depart": "2027-02-02 14:50",
-        "arrive": "2027-02-02 21:00",
-        "duration_min": 370,
+        "price": 9686,
+        "airline": "Air India + Air India Express",
+        "flight_no": "AI 2757, IX 5902",
+        "depart": "2027-02-02 00:15",
+        "arrive": "2027-02-02 07:25",
+        "duration_min": 430,
         "stops": 1
       }
     ],
@@ -71,9 +75,9 @@
     }
   },
   "DEL-COK-2027-02-02": {
-    "last": 11246,
-    "lowest": 10824,
-    "checked_at": "2026-12-28 03:44",
+    "last": 10527,
+    "lowest": 10527,
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -98,53 +102,57 @@
       [
         "2026-12-28 03:44",
         11246
+      ],
+      [
+        "2026-12-29 15:01",
+        10527
       ]
     ],
     "top": [
       {
         "from": "DEL",
         "to": "COK",
-        "price": 11246,
-        "airline": "IndiGo",
-        "flight_no": "6E 6673, 6E 147",
-        "depart": "2027-02-02 21:15",
-        "arrive": "2027-02-03 02:25",
-        "duration_min": 310,
+        "price": 10527,
+        "airline": "Air India Express",
+        "flight_no": "IX 1257, IX 2739",
+        "depart": "2027-02-02 22:10",
+        "arrive": "2027-02-03 03:25",
+        "duration_min": 315,
         "stops": 1
       },
       {
         "from": "DEL",
         "to": "COK",
-        "price": 11456,
+        "price": 10527,
+        "airline": "Air India Express",
+        "flight_no": "IX 1261, IX 1077",
+        "depart": "2027-02-02 07:30",
+        "arrive": "2027-02-02 13:30",
+        "duration_min": 360,
+        "stops": 1
+      },
+      {
+        "from": "DEL",
+        "to": "COK",
+        "price": 10824,
         "airline": "IndiGo",
         "flight_no": "6E 6262",
         "depart": "2027-02-02 17:55",
         "arrive": "2027-02-02 21:05",
         "duration_min": 190,
         "stops": 0
-      },
-      {
-        "from": "DEL",
-        "to": "COK",
-        "price": 11742,
-        "airline": "Air India Express",
-        "flight_no": "IX 1463, IX 1685",
-        "depart": "2027-02-02 17:40",
-        "arrive": "2027-02-03 07:15",
-        "duration_min": 815,
-        "stops": 1
       }
     ],
     "last_alert": {
-      "at": "2026-12-25 14:29",
-      "price": 10824,
-      "why": "new lowest price (was INR 11,273, down INR 449)"
+      "at": "2026-12-29 15:01",
+      "price": 10527,
+      "why": "new lowest price (was INR 10,824, down INR 297)"
     }
   },
   "DEL-CCJ-2027-02-03": {
     "last": 8466,
     "lowest": 8466,
-    "checked_at": "2026-12-28 03:44",
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -169,6 +177,10 @@
       [
         "2026-12-28 03:44",
         8466
+      ],
+      [
+        "2026-12-29 15:01",
+        8466
       ]
     ],
     "top": [
@@ -176,6 +188,17 @@
         "from": "DEL",
         "to": "CCJ",
         "price": 8466,
+        "airline": "IndiGo",
+        "flight_no": "6E 6218, 6E 2601",
+        "depart": "2027-02-03 06:05",
+        "arrive": "2027-02-03 12:25",
+        "duration_min": 380,
+        "stops": 1
+      },
+      {
+        "from": "DEL",
+        "to": "CCJ",
+        "price": 9111,
         "airline": "IndiGo",
         "flight_no": "6E 6814, 6E 2601",
         "depart": "2027-02-03 07:00",
@@ -193,17 +216,6 @@
         "arrive": "2027-02-03 17:45",
         "duration_min": 185,
         "stops": 0
-      },
-      {
-        "from": "DEL",
-        "to": "CCJ",
-        "price": 9820,
-        "airline": "IndiGo",
-        "flight_no": "6E 6212, 6E 6684",
-        "depart": "2027-02-03 14:50",
-        "arrive": "2027-02-03 21:00",
-        "duration_min": 370,
-        "stops": 1
       }
     ],
     "last_alert": {
@@ -213,9 +225,9 @@
     }
   },
   "DEL-COK-2027-02-03": {
-    "last": 10824,
-    "lowest": 10824,
-    "checked_at": "2026-12-28 03:44",
+    "last": 10527,
+    "lowest": 10527,
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -240,9 +252,24 @@
       [
         "2026-12-28 03:44",
         10824
+      ],
+      [
+        "2026-12-29 15:01",
+        10527
       ]
     ],
     "top": [
+      {
+        "from": "DEL",
+        "to": "COK",
+        "price": 10527,
+        "airline": "Air India Express",
+        "flight_no": "IX 1261, IX 1077",
+        "depart": "2027-02-03 07:30",
+        "arrive": "2027-02-03 13:30",
+        "duration_min": 360,
+        "stops": 1
+      },
       {
         "from": "DEL",
         "to": "COK",
@@ -257,36 +284,25 @@
       {
         "from": "DEL",
         "to": "COK",
-        "price": 11974,
-        "airline": "Air India",
-        "flight_no": "AI 2637",
-        "depart": "2027-02-03 20:55",
-        "arrive": "2027-02-04 00:05",
+        "price": 10824,
+        "airline": "IndiGo",
+        "flight_no": "6E 6262",
+        "depart": "2027-02-03 17:55",
+        "arrive": "2027-02-03 21:05",
         "duration_min": 190,
-        "stops": 0
-      },
-      {
-        "from": "DEL",
-        "to": "COK",
-        "price": 12082,
-        "airline": "Air India Express",
-        "flight_no": "IX 2233",
-        "depart": "2027-02-03 06:05",
-        "arrive": "2027-02-03 09:10",
-        "duration_min": 185,
         "stops": 0
       }
     ],
     "last_alert": {
-      "at": "2026-12-25 14:29",
-      "price": 10824,
-      "why": "new lowest price (was INR 11,273, down INR 449)"
+      "at": "2026-12-29 15:01",
+      "price": 10527,
+      "why": "new lowest price (was INR 10,824, down INR 297)"
     }
   },
   "DEL-CCJ-2027-02-04": {
     "last": 8466,
     "lowest": 8466,
-    "checked_at": "2026-12-28 03:44",
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -310,6 +326,10 @@
       ],
       [
         "2026-12-28 03:44",
+        8466
+      ],
+      [
+        "2026-12-29 15:01",
         8466
       ]
     ],
@@ -355,9 +375,9 @@
     }
   },
   "DEL-COK-2027-02-04": {
-    "last": 10824,
-    "lowest": 10824,
-    "checked_at": "2026-12-28 03:44",
+    "last": 10051,
+    "lowest": 10051,
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -382,9 +402,24 @@
       [
         "2026-12-28 03:44",
         10824
+      ],
+      [
+        "2026-12-29 15:01",
+        10051
       ]
     ],
     "top": [
+      {
+        "from": "DEL",
+        "to": "COK",
+        "price": 10051,
+        "airline": "Air India Express",
+        "flight_no": "IX 1261, IX 1077",
+        "depart": "2027-02-04 07:30",
+        "arrive": "2027-02-04 13:30",
+        "duration_min": 360,
+        "stops": 1
+      },
       {
         "from": "DEL",
         "to": "COK",
@@ -399,36 +434,25 @@
       {
         "from": "DEL",
         "to": "COK",
-        "price": 11742,
-        "airline": "Air India Express",
-        "flight_no": "IX 1463, IX 1685",
-        "depart": "2027-02-04 17:40",
-        "arrive": "2027-02-05 07:15",
-        "duration_min": 815,
-        "stops": 1
-      },
-      {
-        "from": "DEL",
-        "to": "COK",
-        "price": 11931,
-        "airline": "Air India Express",
-        "flight_no": "IX 1082",
-        "depart": "2027-02-04 21:55",
-        "arrive": "2027-02-05 01:10",
-        "duration_min": 195,
+        "price": 11905,
+        "airline": "Air India",
+        "flight_no": "AI 2637",
+        "depart": "2027-02-04 20:55",
+        "arrive": "2027-02-05 00:05",
+        "duration_min": 190,
         "stops": 0
       }
     ],
     "last_alert": {
-      "at": "2026-12-25 14:29",
-      "price": 10824,
-      "why": "new lowest price (was INR 11,273, down INR 449)"
+      "at": "2026-12-29 15:01",
+      "price": 10051,
+      "why": "new lowest price (was INR 10,824, down INR 773)"
     }
   },
   "DEL-CCJ-2027-02-05": {
     "last": 8847,
     "lowest": 8847,
-    "checked_at": "2026-12-28 03:44",
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -452,6 +476,10 @@
       ],
       [
         "2026-12-28 03:44",
+        8847
+      ],
+      [
+        "2026-12-29 15:01",
         8847
       ]
     ],
@@ -499,7 +527,7 @@
   "DEL-COK-2027-02-05": {
     "last": 10824,
     "lowest": 10824,
-    "checked_at": "2026-12-28 03:44",
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -524,9 +552,24 @@
       [
         "2026-12-28 03:44",
         10824
+      ],
+      [
+        "2026-12-29 15:01",
+        10824
       ]
     ],
     "top": [
+      {
+        "from": "DEL",
+        "to": "COK",
+        "price": 10824,
+        "airline": "IndiGo",
+        "flight_no": "6E 5195",
+        "depart": "2027-02-05 09:40",
+        "arrive": "2027-02-05 12:50",
+        "duration_min": 190,
+        "stops": 0
+      },
       {
         "from": "DEL",
         "to": "COK",
@@ -541,22 +584,11 @@
       {
         "from": "DEL",
         "to": "COK",
-        "price": 11456,
-        "airline": "IndiGo",
-        "flight_no": "6E 5195",
-        "depart": "2027-02-05 09:40",
-        "arrive": "2027-02-05 12:50",
-        "duration_min": 190,
-        "stops": 0
-      },
-      {
-        "from": "DEL",
-        "to": "COK",
-        "price": 11931,
-        "airline": "Air India Express",
-        "flight_no": "IX 2237",
-        "depart": "2027-02-05 19:30",
-        "arrive": "2027-02-05 22:40",
+        "price": 11905,
+        "airline": "Air India",
+        "flight_no": "AI 2637",
+        "depart": "2027-02-05 20:55",
+        "arrive": "2027-02-06 00:05",
         "duration_min": 190,
         "stops": 0
       }
@@ -570,7 +602,7 @@
   "DEL-CCJ-2027-02-06": {
     "last": 8847,
     "lowest": 8847,
-    "checked_at": "2026-12-28 03:44",
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -594,6 +626,10 @@
       ],
       [
         "2026-12-28 03:44",
+        8847
+      ],
+      [
+        "2026-12-29 15:01",
         8847
       ]
     ],
@@ -619,17 +655,6 @@
         "arrive": "2027-02-06 17:45",
         "duration_min": 185,
         "stops": 0
-      },
-      {
-        "from": "DEL",
-        "to": "CCJ",
-        "price": 10495,
-        "airline": "Air India + Air India Express",
-        "flight_no": "AI 2515, IX 5902",
-        "depart": "2027-02-06 22:00",
-        "arrive": "2027-02-07 07:25",
-        "duration_min": 565,
-        "stops": 1
       }
     ],
     "last_alert": {
@@ -639,9 +664,9 @@
     }
   },
   "DEL-COK-2027-02-06": {
-    "last": 10824,
-    "lowest": 10824,
-    "checked_at": "2026-12-28 03:44",
+    "last": 10527,
+    "lowest": 10527,
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -666,24 +691,28 @@
       [
         "2026-12-28 03:44",
         10824
+      ],
+      [
+        "2026-12-29 15:01",
+        10527
       ]
     ],
     "top": [
       {
         "from": "DEL",
         "to": "COK",
-        "price": 10824,
-        "airline": "IndiGo",
-        "flight_no": "6E 6262",
-        "depart": "2027-02-06 17:55",
-        "arrive": "2027-02-06 21:05",
-        "duration_min": 190,
-        "stops": 0
+        "price": 10527,
+        "airline": "Air India Express",
+        "flight_no": "IX 1261, IX 1077",
+        "depart": "2027-02-06 07:30",
+        "arrive": "2027-02-06 13:30",
+        "duration_min": 360,
+        "stops": 1
       },
       {
         "from": "DEL",
         "to": "COK",
-        "price": 11456,
+        "price": 10824,
         "airline": "IndiGo",
         "flight_no": "6E 5195",
         "depart": "2027-02-06 09:40",
@@ -694,25 +723,25 @@
       {
         "from": "DEL",
         "to": "COK",
-        "price": 11931,
-        "airline": "Air India Express",
-        "flight_no": "IX 2233",
-        "depart": "2027-02-06 06:05",
-        "arrive": "2027-02-06 09:10",
-        "duration_min": 185,
+        "price": 10824,
+        "airline": "IndiGo",
+        "flight_no": "6E 6262",
+        "depart": "2027-02-06 17:55",
+        "arrive": "2027-02-06 21:05",
+        "duration_min": 190,
         "stops": 0
       }
     ],
     "last_alert": {
-      "at": "2026-12-25 14:29",
-      "price": 10824,
-      "why": "new lowest price (was INR 11,273, down INR 449)"
+      "at": "2026-12-29 15:01",
+      "price": 10527,
+      "why": "new lowest price (was INR 10,824, down INR 297)"
     }
   },
   "DEL-CCJ-2027-02-07": {
-    "last": 8785,
+    "last": 9978,
     "lowest": 8768,
-    "checked_at": "2026-12-28 03:44",
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -737,20 +766,13 @@
       [
         "2026-12-28 03:44",
         8785
+      ],
+      [
+        "2026-12-29 15:01",
+        9978
       ]
     ],
     "top": [
-      {
-        "from": "DEL",
-        "to": "CCJ",
-        "price": 8785,
-        "airline": "Air India Express",
-        "flight_no": "IX 1071, IX 5902",
-        "depart": "2027-02-07 21:10",
-        "arrive": "2027-02-08 07:20",
-        "duration_min": 610,
-        "stops": 1
-      },
       {
         "from": "DEL",
         "to": "CCJ",
@@ -770,9 +792,9 @@
     }
   },
   "DEL-COK-2027-02-07": {
-    "last": 10824,
-    "lowest": 10824,
-    "checked_at": "2026-12-28 03:44",
+    "last": 10527,
+    "lowest": 10527,
+    "checked_at": "2026-12-29 15:01",
     "history": [
       [
         "2026-12-24 13:15",
@@ -797,9 +819,24 @@
       [
         "2026-12-28 03:44",
         10824
+      ],
+      [
+        "2026-12-29 15:01",
+        10527
       ]
     ],
     "top": [
+      {
+        "from": "DEL",
+        "to": "COK",
+        "price": 10527,
+        "airline": "Air India Express",
+        "flight_no": "IX 1261, IX 1077",
+        "depart": "2027-02-07 07:30",
+        "arrive": "2027-02-07 13:30",
+        "duration_min": 360,
+        "stops": 1
+      },
       {
         "from": "DEL",
         "to": "COK",
@@ -821,23 +858,12 @@
         "arrive": "2027-02-07 21:05",
         "duration_min": 190,
         "stops": 0
-      },
-      {
-        "from": "DEL",
-        "to": "COK",
-        "price": 11543,
-        "airline": "Air India Express",
-        "flight_no": "IX 1463, IX 1685",
-        "depart": "2027-02-07 17:40",
-        "arrive": "2027-02-08 07:15",
-        "duration_min": 815,
-        "stops": 1
       }
     ],
     "last_alert": {
-      "at": "2026-12-25 14:29",
-      "price": 10824,
-      "why": "new lowest price (was INR 11,564, down INR 740)"
+      "at": "2026-12-29 15:01",
+      "price": 10527,
+      "why": "new lowest price (was INR 10,824, down INR 297)"
     }
   }
 }
