@@ -1,11 +1,3 @@
-[COK-DEL-2027-01-17] now INR 11,413 | last 11413 | lowest seen 10617
-[CCJ-DEL-2027-01-18] now INR 9,845 | last 9825 | lowest seen 8662
-[COK-DEL-2027-01-18] now INR 11,148 | last 11148 | lowest seen 11148
-No price drop - no alert sent.
-=== check 2026-12-23 22:45 ===
-[CCJ-DEL-2027-01-16] skipped (quota saver; last checked 2026-12-23 19:44)
-[COK-DEL-2027-01-16] skipped (quota saver; last checked 2026-12-23 19:44)
-[CCJ-DEL-2027-01-17] skipped (quota saver; last checked 2026-12-23 19:44)
 [COK-DEL-2027-01-17] skipped (quota saver; last checked 2026-12-23 19:44)
 [CCJ-DEL-2027-01-18] skipped (quota saver; last checked 2026-12-23 19:44)
 [COK-DEL-2027-01-18] skipped (quota saver; last checked 2026-12-23 19:44)
@@ -398,3 +390,11 @@ Checked 2026-12-30 14:48.
   (email) ntfy refused email: {"code":40053,"http":400,"error":"invalid request: anonymous email sending is not allowed","link":"https://ntfy.sh/docs/publish/#e-mail-notifications"}
 
   (phone) push sent
+=== check 2026-12-30 23:10 ===
+[2027-02-02] skipped (quota saver; last checked 2026-12-30 14:48)
+[2027-02-03] skipped (quota saver; last checked 2026-12-30 14:48)
+[2027-02-04] skipped (quota saver; last checked 2026-12-30 14:48)
+[2027-02-05] skipped (quota saver; last checked 2026-12-30 14:48)
+[2027-02-06] skipped (quota saver; last checked 2026-12-30 14:48)
+[2027-02-07] skipped (quota saver; last checked 2026-12-30 14:48)
+No price drop - no alert sent.
